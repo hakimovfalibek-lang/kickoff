@@ -1,0 +1,278 @@
+
+@media (max-width: 1024px) {
+    .app-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        padding: var(--space-5) var(--space-5);
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-6);
+    }
+
+    .hero-stats {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .matches-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+
+    .mobile-filters-bar {
+        display: flex;
+    }
+}
+
+/* 768px and below — Small tablet */
+@media (max-width: 768px) {
+    .header-nav {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .hero-title {
+        font-size: 1.625rem;
+    }
+
+    .hero-stats {
+        gap: var(--space-2);
+    }
+
+    .stat-card {
+        padding: var(--space-3) var(--space-4);
+        min-width: 70px;
+    }
+
+    .stat-value {
+        font-size: 1.25rem;
+    }
+
+    .matches-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .match-card {
+        padding: var(--space-4);
+    }
+
+    .modal {
+        max-height: 95vh;
+        border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        position: fixed;
+        bottom: 0;
+        top: auto;
+        transform: translateY(100%);
+    }
+
+    .modal-overlay.open .modal {
+        transform: translateY(0);
+    }
+
+    .detail-teams {
+        gap: var(--space-5);
+    }
+
+    .detail-team-logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .detail-score-value {
+        font-size: 2rem;
+    }
+
+    .lineups-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-8);
+    }
+
+    .stat-row {
+        grid-template-columns: 1fr 60px 1fr;
+        gap: var(--space-2);
+    }
+
+    .toast-container {
+        left: var(--space-4);
+        right: var(--space-4);
+    }
+
+    .toast {
+        max-width: 100%;
+    }
+}
+
+/* 425px and below — Large phone */
+@media (max-width: 425px) {
+    .header-inner {
+        padding: 0 var(--space-4);
+        height: 56px;
+    }
+
+    .logo-text {
+        font-size: 1.125rem;
+    }
+
+    .main-content {
+        padding: var(--space-4);
+    }
+
+    .hero {
+        margin-bottom: var(--space-6);
+    }
+
+    .hero-title {
+        font-size: 1.375rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.875rem;
+    }
+
+    .stat-card {
+        padding: var(--space-3);
+        min-width: 60px;
+    }
+
+    .stat-value {
+        font-size: 1.125rem;
+    }
+
+    .stat-label {
+        font-size: 0.625rem;
+    }
+
+    .match-team-logo {
+        width: 32px;
+        height: 32px;
+    }
+
+    .match-team-name {
+        font-size: 0.875rem;
+    }
+
+    .match-team-score {
+        font-size: 1.125rem;
+    }
+
+    .match-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-2);
+    }
+
+    .detail-teams {
+        gap: var(--space-4);
+    }
+
+    .detail-team-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .detail-team-name {
+        font-size: 0.875rem;
+    }
+
+    .detail-score-value {
+        font-size: 1.75rem;
+    }
+
+    .detail-meta {
+        gap: var(--space-3);
+        font-size: 0.75rem;
+    }
+}
+
+/* 375px and below — Standard phone */
+@media (max-width: 375px) {
+    .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-card {
+        min-width: auto;
+    }
+
+    .match-card {
+        padding: var(--space-3);
+    }
+
+    .match-team-logo {
+        width: 28px;
+        height: 28px;
+    }
+
+    .match-team-name {
+        font-size: 0.8125rem;
+    }
+
+    .match-countdown {
+        font-size: 0.75rem;
+    }
+}
+
+/* 320px — Small phone */
+@media (max-width: 320px) {
+    .header-inner {
+        padding: 0 var(--space-3);
+    }
+
+    .main-content {
+        padding: var(--space-3);
+    }
+
+    .hero-title {
+        font-size: 1.25rem;
+    }
+
+    .match-team-logo {
+        width: 24px;
+        height: 24px;
+    }
+
+    .match-team-name {
+        font-size: 0.75rem;
+    }
+
+    .match-team-score {
+        font-size: 1rem;
+    }
+}
+
+/* Touch-friendly improvements */
+@media (pointer: coarse) {
+    .btn-icon, .match-favorite-btn {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .match-card {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .filter-option, .date-chip, .detail-tab {
+        min-height: 44px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
